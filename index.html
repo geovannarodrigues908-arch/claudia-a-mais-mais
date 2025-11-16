@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quebra-Cabeça do Respeito</title>
+    <style>
+        /* Estilos CSS */
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f4f8;
+            color: #333;
+        }
+
+        h1 {
+            color: #4a5568;
+            margin-bottom: 30px;
+        }
+
+        #puzzle-container {
+            width: 700px;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        #pieces-area {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 15px;
+            border: 2px dashed #a0aec0;
+            border-radius: 8px;
+        }
+
+        .piece {
+            padding: 10px 15px;
+            border-radius: 20px;
+            cursor: grab;
+            user-select: none;
+            text-align: center;
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            transition: transform 0.1s ease-out;
+            /* Propriedade para permitir o drag and drop */
+            position: absolute; /* Para permitir que o jogador arraste livremente */
+        }
+        
+        /* Cores temáticas para as peças */
+        .color-lgbt {
+            background-color: #6a0dad; /* Roxo */
+            color: #ffffff;
+        }
+
+        .color-negro {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        .color-neutro {
+            background-color: #f7b731; /* Amarelo */
+            color: #333;
+        }
+
+        #drop-area {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            padding: 20px;
+            border: 2px solid #2d3748;
+            border-radius: 8px;
+            min-height: 70px;
+            background-color: #e2e8f0;
+            flex-wrap: wrap; /* Permite que os alvos se quebrem em várias linhas */
+        }
+
+        .target {
+            padding: 10px 15px;
+            border: 2px dashed #4a5568;
+            background-color: #cbd5e0;
+            border-radius: 20px;
+            text-align: center;
+            min-width: 80px; /* Largura mínima para os alvos */
+            visibility: hidden; /* Oculta o texto do alvo, mostrando apenas a área */
+        }
+
+        #victory-message {
+            text
